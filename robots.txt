@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lumibookclub.brandrium.kr/sitemap.xml
