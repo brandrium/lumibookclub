@@ -296,6 +296,28 @@ section[id]{scroll-margin-top:90px}
 .more-links{display:flex;gap:24px;flex-wrap:wrap;margin:26px 0 0;font-size:16px;font-weight:600}
 .more-links a{color:var(--ct);text-decoration:none}
 .more-links a:hover{text-decoration:underline}
+.sec:not(.alt)+.sec:not(.alt){border-top:1px solid var(--line)}
+.news .k{font-size:13px;font-weight:700;color:var(--ct);margin:18px 20px 0}
+.news .k+strong{margin-top:6px}
+.news .t{font-size:14.5px;line-height:1.6;color:var(--ink2);margin:8px 20px 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.news a:not(:has(img)) .t{-webkit-line-clamp:5}
+#news .k{display:none}
+#news .news strong{margin-top:18px}
+.h-page{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.02em}
+.sub{margin-top:14px;color:var(--ink2);font-size:16.5px;max-width:720px}
+.h-sub{font-size:clamp(20px,2.2vw,24px);font-weight:800;margin:56px 0 20px}
+.post{max-width:760px;margin:0 auto;padding:clamp(48px,8vw,96px) 24px}
+.post .k a{color:var(--ct);font-weight:700;text-decoration:none}
+.post h1{font-size:clamp(28px,4.6vw,44px);margin-top:12px}
+.post time{display:block;margin-top:12px;color:var(--ink2);font-size:15px}
+.post .body{margin-top:36px;font-size:17.5px;line-height:1.85}
+.post .body h2{font-size:clamp(21px,2.4vw,26px);margin:44px 0 12px}
+.post .body p+p{margin-top:16px}
+.post figure{margin:28px 0}
+.post figure img{width:100%;border-radius:var(--r)}
+.post .back{display:flex;gap:10px;flex-wrap:wrap;margin-top:48px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ct);color:#fff;font-weight:700;text-decoration:none}
+.pill.line{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 
 /* 시간·리뷰·상담 */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -441,7 +463,11 @@ section[id]{scroll-margin-top:90px}
 @media (max-width:600px){
   .news{grid-template-columns:minmax(0,1fr);gap:10px}
   .news a{display:grid;grid-template-columns:88px minmax(0,1fr);grid-auto-rows:min-content;column-gap:14px;padding:12px}
-  .news img{grid-row:1/span 2;width:88px;aspect-ratio:1;border-radius:10px}
+  .news img{grid-row:1/span 3;width:88px;aspect-ratio:1;border-radius:10px}
+  .news a:not(:has(img)){grid-template-columns:minmax(0,1fr)}
+  .news .k{margin:0;font-size:12.5px}
+  .news .k+strong,#news .news strong{margin-top:2px}
+  .news .t{display:none}
   .news strong{font-size:16px;margin:2px 0 0;max-height:2.9em}
   .news time{margin:0;padding:6px 0 0;font-size:13px}
   .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -457,9 +483,10 @@ section[id]{scroll-margin-top:90px}
   .reveal,.reveal.pre{transition:none;opacity:1;transform:none}
   .btn,.prog li,.news a,.other,.works img,.brand{transition:none}
 }
+body{--c:#2380C1;--ct:#1A6AA3;--tint:#EEF4FA;--soft:#D5E5F3}
 </style>
 </head>
-<body style="--c:#2380C1;--ct:#1A6AA3;--tint:#EEF4FA;--soft:#D5E5F3">
+<body>
 <a class="skip" href="#main">본문 바로가기</a>
 
 
@@ -515,11 +542,7 @@ section[id]{scroll-margin-top:90px}
     </ul>
   </div>
 </section>
-<section class="sec alt" id="news" aria-labelledby="news-t">
-  <div class="wrap">
-<div class="sh"><p class="eb">블로그</p><h2 id="news-t">최근 수업 일지</h2></div><ul class="news reveal"><li><a href="https://blog.naver.com/rumibook_bongdam/224170329446" target="_blank" rel="noopener"><img src="img/n/224170329446.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>독서논술 학원과 글쓰기 학원의 차이점</strong><time datetime="2026-02-03">2026년 2월 3일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224152155199" target="_blank" rel="noopener"><img src="img/n/224152155199.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>센터 친구들이 함께 읽은 책 〈강물이 흘러가도록〉</strong><time datetime="2026-01-19">2026년 1월 19일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224129469920" target="_blank" rel="noopener"><img src="img/n/224129469920.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>신문 만드는 초등학생, 글 잘 쓰는 비결</strong><time datetime="2025-12-31">2025년 12월 31일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224128062929" target="_blank" rel="noopener"><img src="img/n/224128062929.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>한글떼기의 최적기는 언제일까 (소한이 체험 수업)</strong><time datetime="2025-12-30">2025년 12월 30일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224035226427" target="_blank" rel="noopener"><img src="img/n/224035226427.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>초등 독서논술, 이렇게 달라져요</strong><time datetime="2025-10-09">2025년 10월 9일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224029631443" target="_blank" rel="noopener"><img src="img/n/224029631443.webp" width="365" height="365" alt="" loading="lazy" decoding="async"><strong>생각이 확장되는 독서법, 마인드맵 활동</strong><time datetime="2025-10-02">2025년 10월 2일</time></a></li></ul><p class="more-links"><a href="https://blog.naver.com/rumibook_bongdam" target="_blank" rel="noopener">네이버 블로그 전체 보기 ›</a><a href="https://www.instagram.com/rumibook_bongdam/" target="_blank" rel="noopener">인스타그램 ›</a></p><p class="src">수업 흐름·진단·코스·교재: 루미북클럽 공식 홈페이지(lumiclub.kr, 2026.12.22 확인) · 센터 수업: 센터 블로그 · 교습소 등록: 경기도교육청 학원 정보(나이스)</p>
-  </div>
-</section>
+
 
 <section class="sec" id="hours" aria-labelledby="hours-t">
   <div class="wrap">
@@ -588,6 +611,15 @@ section[id]{scroll-margin-top:90px}
         <div class="btns"><a class="btn sm" href="https://map.naver.com/p/entry/place/1579033035" target="_blank" rel="noopener">네이버 지도</a><a class="btn sm" href="https://map.kakao.com/link/map/%EC%96%B4%EB%B0%98%EC%84%BC%ED%84%B0%ED%94%84%EB%9D%BC%EC%9E%90,37.2250814,126.9469963" target="_blank" rel="noopener">카카오맵</a></div>
       </div>
     </div>
+  </div>
+</section>
+<section class="sec alt" id="news" aria-labelledby="news-t">
+  <div class="wrap">
+<div class="sh"><p class="eb">블로그</p><h2 id="news-t">센터 블로그 글</h2></div>
+<!--news-->
+<ul class="news"><li><a href="https://blog.naver.com/rumibook_bongdam/224170329446" target="_blank" rel="noopener"><img src="blog/n/d6d1cdc9df6f.png" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>[루미북클럽] 오늘 무엇을 배웠을까요? (독서논술학원과 글쓰기 학원의 차이점)</strong><span class="t">“논술학원이랑 글쓰기 학원은 뭐가 다른가요?” 꽤나 자주 듣는 질문입니다. 둘 다 글을 쓰는 곳처럼 보이지만, 출발점은 완전히 다릅니다. 글쓰기 학원은 문장 정리, 맞춤법, 구성 등 ‘어떻게 쓰는가’를 배우고 독서논…</span><time datetime="2026-02-03">2026년 2월 3일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224161601502" target="_blank" rel="noopener"><img src="blog/n/c217b9ac1517.png" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>[루미북클럽] 초등학생의 책편식이 가져오는 문제점(feat. 개정된 국어 교과 내용)</strong><span class="t">이 책들은 루미북클럽 봉담점에 마련된 초등학생 필독서입니다. 요즘 초등학생들, 학부모님들과 독서 고민을 나누다 보면 가장 자주 듣는 말이 있어요. “책은 읽는데, 늘 같은 종류만 읽어요.” 만화책, 시리즈물, 가벼운…</span><time datetime="2026-01-27">2026년 1월 27일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224152155199" target="_blank" rel="noopener"><img src="blog/n/6615d1e71541.jpg" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>루미북클럽 친구들 모두가 읽은 책 &lt;강물이 흘러가도록&gt;</strong><span class="t">봉담 루미북클럽 친구들 모두가 읽은 책 「강물이 흘러가도록」입니다. 이 책은 스위프트 강가에서 자라난 주인공의 어린 시절과 대도시가 가뭄을 겪으며 스위프트 강에 댐이 세워지고 그로 인해 주변 마을이 침수되는 과정을…</span><time datetime="2026-01-19">2026년 1월 19일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224129469920" target="_blank" rel="noopener"><img src="blog/n/22aa1530e27a.png" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>[루미북클럽 수현원] 신문 만드는 초등학생! 글 잘 쓰는 비결은?</strong><span class="t">이렇게 글 잘 쓰는 초등학생, 어디서 배우는 걸까요? 루미북클럽 수현원 &quot;글을 잘 쓰는 아이는 타고난 재능일까요?&quot; 그렇게 생각하지 않습니다. 아이들의 글은 어떤 과정을 경험하느냐에 따라 충분히 달라질 수 있으니까요…</span><time datetime="2025-12-31">2025년 12월 31일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224128062929" target="_blank" rel="noopener"><img src="blog/n/8e960a90d53d.png" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>[루미북클럽 수현원] 한글떼기의 최적기는 언제일까?(feat. 소한이 무료 체험수업)</strong><span class="t">소한이 체험수업은 오늘도 아이들의 웃음 속에서 즐겁게 진행되었습니다. 아이들이 특히 좋아하는 소한이 꼬마 카드를 활용해, 놀이하듯 자연스럽게 한글을 익혀가는 시간을 가졌습니다. 수업을 하다 보면 아이들이 어느 순간…</span><time datetime="2025-12-30">2025년 12월 30일</time></a></li><li><a href="https://blog.naver.com/rumibook_bongdam/224121440081" target="_blank" rel="noopener"><img src="blog/n/ddeccbc2f18c.jpg" alt="" loading="lazy" decoding="async"><span class="k">루미북클럽소식</span><strong>[루미북클럽수업후기] 주인공에게 편지쓰기 활동</strong><span class="t">이번주 루미북클럽 수업에서는 책을 읽고 을 진행했어요. 이야기를 충분히 읽은 뒤, 이야기 속에서 특히 중요하게 다뤄진 네 개의 핵심 단어를 아이들과 함께 골랐습니다. 그리고 그 단어의 의미를 파악한 뒤 활용해 주인공…</span><time datetime="2025-12-24">2025년 12월 24일</time></a></li></ul><p class="more-links"><a href="blog/">소식 전체 보기 ›</a><a href="https://blog.naver.com/rumibook_bongdam" target="_blank" rel="noopener">네이버 블로그 ›</a></p>
+<!--/news-->
+<p class="src">수업 흐름·진단·코스·교재: 루미북클럽 공식 홈페이지(lumiclub.kr, 2026.12.22 확인) · 센터 수업: 센터 블로그 · 교습소 등록: 경기도교육청 학원 정보(나이스)</p>
   </div>
 </section>
 </main>
